@@ -1,6 +1,6 @@
 Welcome to the uw_junocam wiki!
 
-To install uw_junocam, follow these steps:
+To install uw_junocam for first-time setup, follow these steps:
 
 First clone the git repository, then navigate to the repository folder.
 
@@ -13,5 +13,18 @@ Next, run:
 
     cd uw_junocam_client
     npm install
+
+This should set up the front end of the web program.
+
+To start the program, run:
+
+    cd uw_junocam_client
     npm start --port 3001
+
+On a different terminal, run:
+
+    conda activate uw_junocam_client
+    python app.py
+
+This starts the front-end React portion of the web-app and the back-end Flask server that the front-end queries to.
 
