@@ -10,5 +10,6 @@ In a terminal, run:
 Next, run:
 
     cd uw_junocam_client
+    npm install
     npm start
 
