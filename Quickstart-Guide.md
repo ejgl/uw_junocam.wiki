@@ -1,5 +1,7 @@
 To install uw_junocam, follow these steps:
 
+First clone the git repository, then navigate to the repository folder.
+
 In a terminal, run:
 
     conda create --name uw_junocam -c conda-forge python numpy Pillow astropy astroquery httpx rich flask
