@@ -13,5 +13,5 @@ Next, run:
 
     cd uw_junocam_client
     npm install
-    npm start
+    npm start --port 3001
 
