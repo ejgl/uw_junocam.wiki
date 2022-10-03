@@ -9,7 +9,7 @@ In a terminal, run:
     conda create --name uw_junocam -c conda-forge python numpy Pillow astropy astroquery httpx rich flask cv2
     pip install pds.api_client
 
-This creates the conda environment that the backend relies upon.
+This creates the conda environment that the backend relies upon. If this does not work, try installing [Node.js](https://nodejs.org/en/download/)
 
 Next, run:
 
