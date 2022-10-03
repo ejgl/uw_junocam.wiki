@@ -18,7 +18,7 @@ Next, run:
 
 This should set up the front end of the web program. If this does not work, try installing [Node.js](https://nodejs.org/en/download/) and trying again.
 
-To start the program, run:
+To start the web app, run:
 
     cd uw_junocam_client
     npm start --port 3001
